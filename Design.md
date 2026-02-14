@@ -26,4 +26,5 @@ We hebben 3 typische gebruikers uitgewerkt.
 
 
 ### Detailpagina
-<img width="1752" height="956" alt="Schermafbeelding 2026-02-14 142758" src="https://github.com/user-attachments/assets/97a89f33-165f-4849-b011-db176df51a72" />
+<img width="1791" height="936" alt="image" src="https://github.com/user-attachments/assets/4620c033-8d87-4139-89ec-16ef4ef7b7be" />
+
