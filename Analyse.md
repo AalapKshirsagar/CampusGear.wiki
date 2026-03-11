@@ -5,25 +5,23 @@ Hieronder zie je de entiteiten en hun relaties binnen de database van CampusGear
 
 ```mermaid
 erDiagram
-    USER ||--o{ ITEM : "bezit"
-    USER ||--o{ RESERVATION : "plaatst"
-    ITEM ||--o{ RESERVATION : "heeft"
+    STUDENT }|..|{ CAMPUS : "studeert aan"
+    STUDENT ||--o{ ITEM : "bezit"
+    STUDENT ||--o{ RESERVATION : "maakt"
+    ITEM ||--o{ RESERVATION : "wordt geboekt in"
 
-    USER {
-        string email
-        string password
-        string naam
-        string campus
+    STUDENT {
+        string student_id
     }
     ITEM {
-        string titel
-        string omschrijving
-        string categorie
-        string status
-        string image_url
+        string item_id
     }
     RESERVATION {
-        date startDatum
-        date eindDatum
-        string status
+        date start_date
+        date end_date
+    }
+    CAMPUS {
+        string naam
+        string adres
+        string city
     }
