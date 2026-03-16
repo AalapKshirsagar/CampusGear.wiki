@@ -1,8 +1,13 @@
 ```mermaid
 erDiagram
-    USER ||--o{ ITEM : "bezit"
+    STUDENT ||--o{ ITEM : "bezit"
     USER ||--o{ RESERVATION : "plaatst"
     ITEM ||--o{ RESERVATION : "heeft"
+  
+
+    
+
+
 
     
 USER {
