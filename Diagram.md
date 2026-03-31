@@ -1,0 +1,5 @@
+Acticity Diagram
+<img width="1695" height="780" alt="ActivityDiagram-CG" src="https://github.com/user-attachments/assets/cb22b437-6f59-448d-8043-2b157753a0bd" />
+
+
+
