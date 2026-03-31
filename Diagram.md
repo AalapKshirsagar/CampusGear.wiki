@@ -24,6 +24,7 @@
 
 ## State-Diagram
 
+<img width="1656" height="696" alt="image" src="https://github.com/user-attachments/assets/a68dffd4-ba68-4981-9d46-a7f154b50874" />
 
 
 
