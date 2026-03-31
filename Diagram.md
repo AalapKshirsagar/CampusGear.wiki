@@ -7,6 +7,11 @@
 <img width="1715" height="807" alt="image" src="https://github.com/user-attachments/assets/a056eecd-b683-4a17-8dcb-7340389bda42" />
 
 
+## Sequence-Diagram
+<img width="1671" height="844" alt="image" src="https://github.com/user-attachments/assets/0d4269df-2b7e-491c-918f-c3ae96d5f62d" />
+
+
+
 
 
 
