@@ -3,6 +3,12 @@ Acticity Diagram
 
 
 
+## Use-case-diagram
+<img width="1715" height="807" alt="image" src="https://github.com/user-attachments/assets/a056eecd-b683-4a17-8dcb-7340389bda42" />
+
+
+
+
 
 
 
